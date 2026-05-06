@@ -7,9 +7,27 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Joke Viewer</h1>
-    <div id="joke">
+    <div class="page-shell">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Funny App</p>
+                <h1>Joke Viewer</h1>
+                <p class="subtitle">Get a random laugh in one click. Refresh the joke whenever you want.</p>
+            </div>
+        </header>
 
+        <main class="joke-card" aria-live="polite">
+            <div id="joke" class="joke-text">Loading your joke...</div>
+            <div class="joke-meta">
+                <span id="joke-category" class="joke-category"></span>
+                <span class="joke-source">Source: freeapi.app</span>
+            </div>
+        </main>
+
+        <div class="controls">
+            <button id="new-joke" type="button">Show another joke</button>
+            <p id="status" class="status-message"></p>
+        </div>
     </div>
 
     <script src="logic.js"></script>
